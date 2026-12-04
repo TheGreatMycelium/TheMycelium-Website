@@ -1,3 +1,6 @@
-.grid {
-    grid-template-columns: repeat(4, 280px);
+.projets {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
 }

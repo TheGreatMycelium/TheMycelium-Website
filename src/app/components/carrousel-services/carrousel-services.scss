@@ -1,7 +1,7 @@
 :host { display: block; }
 
 .scene {
-  --step: 90svh;
+  --step: 250svh;
   height: calc(100svh + var(--count) * var(--step));
 }
 

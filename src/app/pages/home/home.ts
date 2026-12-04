@@ -57,40 +57,22 @@ import { Seo } from "../../services/seo";
         <ul>
           <li>
             <p>
-              Un site Web, c'est une visibilité instantanné.
-              Une porte ouverte sur votre activité, 
-              sur votre quotidien et votre manière de travailler, 
-              c'est un moyen très rapide de vous faire connaitre. 
-              Vous êtes seul maitre à bord, 
-              laissez votre créativité s'exprimer et résonner chez les autres.
+              Un site Web, c'est une visibilité instantanée. Une porte ouverte sur votre activité, sur votre quotidien et votre manière de travailler, c'est un moyen très rapide de vous faire connaitre. Vous êtes seul maitre à bord, laissez votre créativité s'exprimer et résonner chez les autres.
             </p>
           </li>
           <li>
             <p>
-              Un site web, c'est aussi un argument de stabilité.
-              Toute grande enseigne, toute entreprise serieuse possède un site web, 
-              c'est un outil rassurant pour le client ou le patient, 
-              encore plus aujourd'hui où la création de site web est devenue
-              beaucoup plus simple et accessible qu'avant
+              Un site web, c'est aussi un argument de stabilité. Toute grande enseigne, toute entreprise sérieuse possède un site web, c'est un outil rassurant pour le client ou le patient, encore plus aujourd'hui où la création de site web est devenue beaucoup plus simple et accessible qu'avant.
             </p>
           </li>
           <li>
             <p>
-              Un site web, c'est aussi un endroit ou vous pouvez vous permettre 
-              d'aller plus loin, 
-              de proposer des explications plus poussées, des tests, 
-              des reflexions, des jeux interactifs, 
-              des expériences pour mettre en avant votre activité, 
-              vos talents et vos créations.
+              Un site web, c'est aussi un endroit où vous pouvez vous permettre d'aller plus loin, de proposer des explications plus poussées, des tests, des réflexions, des jeux interactifs, des expériences pour mettre en avant votre activité, vos talents et vos créations.
             </p>
           </li>
           <li>
             <p>
-              Un site, c'est aussi une valeure sur dans le monde de l'IA.
-              Les gens ne cherchent plus sur google, il demande à ChatGPT,
-              et les réponses qu'il donnera seront directement liées à votre présence en ligne, 
-              aux commentaires des gens, aux mentions qui sont faites de vous et 
-              à la solidité de votre image sur le web.
+              Un site, c'est aussi une valeur sûre dans le monde de l'IA. Les gens ne cherchent plus sur google, il demande à ChatGPT, et les réponses qu'il donnera seront directement liées à votre présence en ligne, aux commentaires des gens, aux mentions qui sont faites de vous et à la solidité de votre image sur le web.
             </p>
           </li>
         </ul>

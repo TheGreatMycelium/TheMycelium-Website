@@ -27,14 +27,14 @@
   margin-bottom: 2rem;
 }
 
-.process {
+.processes {
   margin-top: 4rem;
 
-  .grid {
-      grid-template-columns: repeat(4, 280px);
-    }
-
   ol {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
     list-style: none;
     padding: 0;
     gap: 1.5rem;

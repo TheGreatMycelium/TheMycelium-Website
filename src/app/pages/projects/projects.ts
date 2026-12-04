@@ -8,7 +8,7 @@ import { Seo } from '../../services/seo';
   imports: [ProjectCard],
   template: `
    <h1>Les créations du Mycélium</h1>
-   <div class="grid">
+   <div class="projets">
       @for (project of projects; track project.slug) {
         <app-project-card [project]="project" />
       }

@@ -17,9 +17,9 @@ import { Seo } from '../../services/seo';
       <app-carrousel-services />      
     </section>
 
-    <section class="process">
+    <section class="processes">
       <h2>Mon process</h2>
-      <ol class="grid">
+      <ol>
         @for (step of steps; track step.title) {
           <li>
             <h3>{{ step.title }}</h3>
