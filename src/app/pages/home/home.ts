@@ -11,7 +11,7 @@ import { Seo } from "../../services/seo";
   template: `
     <section class="hero" #hero>
       <img src="/the_mycelium_logo_round_web.svg" alt="" />
-      <h1>Développeur Web et Webmaster</h1>
+      <h1>Développement Web et Webmastering</h1>
       <p>Rejoins le Mycélium. Travailles l'esprit tranquille.</p>
         <!--
       <div class="actions">

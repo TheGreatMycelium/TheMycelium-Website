@@ -28,27 +28,40 @@ h3 {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 10rem;
+  gap: 4rem;
+  border-radius: 2rem;
+  background-color: var(--color-text);
+  padding: 4rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+
+  article {
+    width: 100%;
+    background-color: var(--color-bg);
+    padding: 1em;
+    border-radius: 2rem;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+      &::before {
+        content: "⤍";
+      }
+    }
+
+    img {
+      max-width: clamp(2rem, 25vw, 25rem);
+      border-radius: 15rem;
+      border: 3px solid var(--color-text);
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    }
+  }
 }
 
 .flex {
   justify-content: space-around;
-  gap: 10rem;
-
-  li {
-    display: flex;
-    align-items: center;
-    gap: .8rem;
-    &::before {
-      content: "⤍";
-    }
-  }
-
-  img {
-    max-width: clamp(2rem, 35vw, 30rem);
-    border-radius: 15rem;
-    border: 3px solid var(--color-text);
-  }
+  
 }
 
 .why {
@@ -92,8 +105,8 @@ h3 {
     }
   }
 
-  .flex { 
-    flex-wrap: wrap;
+  .services {
+    padding: 2rem;
     gap: 2rem;
   }
 }
