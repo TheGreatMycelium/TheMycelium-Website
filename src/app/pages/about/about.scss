@@ -5,11 +5,8 @@
   p { color: var(--color-colored); font-size: 1.1rem; }
 }
 
-.groups {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1.5rem;
-  margin-top: 1.5rem;
+.grid {
+  grid-template-columns: repeat(4, 280px);
 }
 
 .group {

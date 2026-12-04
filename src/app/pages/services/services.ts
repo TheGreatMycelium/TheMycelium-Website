@@ -1,29 +1,25 @@
 import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { SERVICES } from '../../data/services';
-import { ServiceCard } from '../../components/service-card/service-card';
+import { CarrouselServices } from '../../components/carrousel-services/carrousel-services';
 import { Seo } from '../../services/seo';
 
 @Component({
   selector: 'app-services',
-  imports: [RouterLink, ServiceCard],
+  imports: [RouterLink, CarrouselServices],
   template: `
-    <div class="intro">
-      <h1>Services</h1>
-      <p>
-        Un site entier, ou seulement quelques retouches?
-      </p>
-    </div>
+    <section class="propositions">
 
-    <div class="grid">
-      @for (service of services; track service.title) {
-        <app-service-card [service]="service" />
-      }
-    </div>
+      <div class="intro">
+        <h1>Les propositions du Mycélium</h1>
+        <span>⇟⇣</span>
+      </div>
+
+      <app-carrousel-services />      
+    </section>
 
     <section class="process">
-      <h2>Comment je travaille</h2>
-      <ol>
+      <h2>Mon process</h2>
+      <ol class="grid">
         @for (step of steps; track step.title) {
           <li>
             <h3>{{ step.title }}</h3>
@@ -43,7 +39,6 @@ import { Seo } from '../../services/seo';
 })
 
 export class Services {
-  services = SERVICES;
 
   steps = [
     { title: 'Échange', text: 'On définit ensemble vos besoins, vos objectifs et votre budget.' },

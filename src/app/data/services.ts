@@ -6,6 +6,7 @@ export interface Service {
     besoin: string;
     imageUrl: string;
     features: string[];
+    solutions: string[];
 }
 
 export const SERVICES: Service[] = servicesJson;

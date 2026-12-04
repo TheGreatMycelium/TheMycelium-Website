@@ -2,13 +2,17 @@
     {
         "pair": false,
         "title": "Site vitrine",
-        "besoin": "Un site vitrine, pour promouvoir ton activité ?",
+        "besoin": "Vous avez une activité et vous recherchez de la visibilité en ligne, un lieu où communiquer, rassembler et promouvoir?",
         "imageUrl": "/illu_site_vitrine.jpg",
         "features": [
             "Design adapté à votre identité",
             "Site responsive (mobile, tablette, ordinateur)",
             "Optimisation SEO et performances",
             "Code modulaire pour évoluer facilement"
+        ],
+        "solutions": [
+            "bla",
+            "bla"
         ]
     },
     {
@@ -21,6 +25,10 @@
             "Modification autonome par vos soins",
             "Configuration du nom de domaine",
             "Prise en main et formation"
+        ],
+        "solutions": [
+            "bla",
+            "bla"
         ]
     },
     {
@@ -33,6 +41,10 @@
             "Suivi des performances et du référencement",
             "Corrections et évolutions",
             "Sauvegardes et sécurité"
+        ],
+        "solutions": [
+            "bla",
+            "bla"
         ]
     },
     {
@@ -45,6 +57,10 @@
             "Choix du meilleur média",
             "Conception, développement, déploiement et suivis",
             "Mise à jour, évolution constante"
+        ],
+        "solutions": [
+            "bla",
+            "bla"
         ]
     }
 ]

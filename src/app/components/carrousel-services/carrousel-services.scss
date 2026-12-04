@@ -1,0 +1,70 @@
+:host { display: block; }
+
+.scene {
+  --step: 90svh;
+  height: calc(100svh + var(--count) * var(--step));
+}
+
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+}
+
+.track {
+  transform: translateY(calc(var(--index, 0) * -100svh));
+  transition: transform .6s cubic-bezier(.4, 0, .2, 1);
+  will-change: transform;
+}
+
+.slide {
+  height: 100svh;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;   // interdit de « sauter » un concept lors d'un geste rapide
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  background: radial-gradient(circle at 50% 35%,
+    color-mix(in srgb, var(--slide-color) 35%, transparent), transparent 70%);
+
+  h2 { font-size: clamp(2rem, 6vw, 4rem); margin: 0 0 1rem; }
+  p { max-width: 600px; color: var(--color-muted); font-size: 1.15rem; }
+}
+
+.dots {
+  position: absolute;
+  right: .5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+
+  button {
+    width: 24px;           // zone tactile confortable
+    height: 24px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+
+    &::after {
+      content: '';
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 2px solid var(--color-text);
+    }
+    &.active::after { background: var(--color-text); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track { transition: none;}
+}

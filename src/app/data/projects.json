@@ -1,22 +1,35 @@
 [
     {
-        "slug": "LDVL",
-        "title": "La Voie Du Loup",
-        "description": "Site de l'asso",
-        "tags": ["Associatif", "Kung-fu", "Sport"],
+        "slug": "DPcom",
+        "title": "DPcom",
+        "description": "Entreprise d'installation et de maintenance de systèmes de sécurité incendie",
+        "tags": ["PME", "Batiment", "SSI"],
+        "url": "https://dpcom-test.netlify.app",
         "year": 2026,
-        "details": ["Oui","Non","Peut-etre"]
+        "details": ["Vitrine","Angular","Présentation"]
     },
     {
-        "slug": "ecole-SZQD",
-        "title": "Sheng Zhi Qi Dao",
-        "description": "Site de l'école",
-        "tags": ["Associatif", "Kung-fu", "Sport"]
+        "slug": "Default1",
+        "title": "Default1",
+        "description": "Default",
+        "tags": ["Default"],
+        "year": 2026,
+        "details": ["Default"]
     },
     {
-        "slug": "pratiquant",
-        "title": "A voir plus tard",
-        "description": "Site du pratiquant",
-        "tags": ["Associatif", "Bien-être", "Mieux-être"]
+        "slug": "Default2",
+        "title": "Default2",
+        "description": "Default",
+        "tags": ["Default"],
+        "year": 2026,
+        "details": ["Default"]
+    },
+    {
+        "slug": "Default3",
+        "title": "Default3",
+        "description": "Default",
+        "tags": ["Default"],
+        "year": 2026,
+        "details": ["Default"]
     }
 ]

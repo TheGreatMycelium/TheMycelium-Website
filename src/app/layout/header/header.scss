@@ -1,10 +1,24 @@
-.header {
-  position: relative;               // sert de repère au menu déroulant
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  padding: 0 2rem;
+:host {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: block;
   height: var(--header-height);
+  align-content: center;
+}
+
+.header {
+  position: relative;
+  place-self: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: calc(var(--header-height) / 2);
+  width: 60%;
+  border-radius: 2rem;
+  padding: 0 2rem;
+  background-color: var(--color-bg);
+  opacity: .95;
   box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);  
 }
 
@@ -87,4 +101,10 @@ nav {
 
 @media (prefers-reduced-motion: reduce) {
   .menu-toggle span { transition: none; }
+}
+
+@media (max-width: 768px) {
+  .header {
+    width: 90%;
+  }
 }

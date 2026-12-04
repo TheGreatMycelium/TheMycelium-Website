@@ -17,7 +17,7 @@ import { Seo } from '../../services/seo';
 
     <section>
       <h2>Compétences</h2>
-      <div class="groups">
+      <div class="grid">
         @for (group of about.skillGroups; track group.category) {
           <div class="group">
             <h3>{{ group.category }}</h3>

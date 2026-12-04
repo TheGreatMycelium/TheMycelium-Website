@@ -5,8 +5,6 @@ import { SERVICES } from "../../data/services";
 import { PROJECTS } from "../../data/projects";
 import { Seo } from "../../services/seo";
 
-const SCROLL_RANGE = 600;
-
 @Component({
   selector: 'app-home',
   imports: [RouterLink, ProjectCard],
@@ -28,7 +26,7 @@ const SCROLL_RANGE = 600;
           <article class="flex">
             @if (!service.pair) {
               <div class="service">
-                <h3>{{ service.besoin }}</h3>
+                <h3>{{ service.title }}</h3>
                 <ul>
                   @for (feature of service.features; track feature){
                     <li>{{ feature }}</li>
@@ -40,7 +38,7 @@ const SCROLL_RANGE = 600;
             @else {
               <img src="{{ service.imageUrl }}" alt="Illustration Site Vitrine">
               <div class="service">
-                <h3>{{ service.besoin }}</h3>
+                <h3>{{ service.title }}</h3>
                 <ul>
                   @for (feature of service.features; track feature){
                     <li>{{ feature }}</li>
@@ -115,40 +113,7 @@ export class Home {
   services = SERVICES;
   latestProjects = PROJECTS.slice(0,3);
 
-  private hero = viewChild.required<ElementRef<HTMLElement>>('hero');
-
   constructor(){
-    const destroyRef = inject(DestroyRef);
-
-    afterNextRender(() => {
-      const el = this.hero().nativeElement;
-
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        el.style.setProperty('--progress', '1');
-        return;
-      }
-
-      let frame = 0;
-
-      const update = () => {
-        const progress = Math.min(Math.max(window.scrollY / SCROLL_RANGE, 0), 1);
-        el.style.setProperty('--progress', String(progress));
-        frame = 0;
-      };
-
-      const onScroll = () => {
-        if (!frame) frame = requestAnimationFrame(update);
-      };
-
-      window.addEventListener('scroll', onScroll, { passive: true });
-      update();
-
-      destroyRef.onDestroy(() => {
-        window.removeEventListener('scroll', onScroll);
-        cancelAnimationFrame(frame);
-      });
-    });
-
     inject(Seo).update({
       title: 'Bienvenu',
       description: 'Un projet, une expansion, un renouveau? Je vous aide à concrétiser votre présence en ligne',
