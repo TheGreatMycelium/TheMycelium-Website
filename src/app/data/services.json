@@ -1,14 +1,13 @@
 [
     {
-        "pair": false,
         "title": "Site vitrine",
         "besoin": "Vous avez une activité et vous recherchez de la visibilité en ligne, un lieu où communiquer, rassembler et promouvoir?",
-        "imageUrl": "/illu_site_vitrine.jpg",
+        "imageUrl": "/webp/vitrine-exemple.webp",
         "features": [
-            "Design adapté à votre identité",
-            "Site responsive (mobile, tablette, ordinateur)",
-            "Optimisation SEO et performances",
-            "Code modulaire pour évoluer facilement"
+            "Identité claire",
+            "Site responsive",
+            "Optimisation SEO",
+            "Évolution facile"
         ],
         "solutions": [
             "bla",
@@ -16,15 +15,14 @@
         ]
     },
     {
-        "pair": true,
         "title": "Site CMS",
         "besoin": "Un soutien pour la création ou la mise à jour de ton site ?",
-        "imageUrl": "/illu_maj_soutien.jpg",
+        "imageUrl": "/webp/wordpress-exemple.webp",
         "features": [
             "Mise en place rapide",
-            "Modification autonome par vos soins",
-            "Configuration du nom de domaine",
-            "Prise en main et formation"
+            "Modification autonome",
+            "Configuration facile",
+            "Aide et formation"
         ],
         "solutions": [
             "bla",
@@ -32,15 +30,14 @@
         ]
     },
     {
-        "pair": false,
         "title": "Webmastering",
         "besoin": "Du Webmastering, de l'optimisation SEO et recherche IA ?",
-        "imageUrl": "/illu_seo.jpg",
+        "imageUrl": "/webp/webmastering-exemple.webp",
         "features": [
-            "Mise à jour de contenu",
-            "Suivi des performances et du référencement",
-            "Corrections et évolutions",
-            "Sauvegardes et sécurité"
+            "Mise à jour",
+            "KPI et SEO",
+            "Corrections",
+            "Sécurité"
         ],
         "solutions": [
             "bla",
@@ -48,10 +45,9 @@
         ]
     },
     {
-        "pair": true,
         "title": "Conception totale",
         "besoin": "Un projet entier, pour lancer ton activité ?",
-        "imageUrl": "/illu_full_projet.jpg",
+        "imageUrl": "/webp/concept-exemple.webp",
         "features": [
             "Création de 0",
             "Choix du meilleur média",

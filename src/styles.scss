@@ -12,7 +12,7 @@
   --font-main: system-ui, -apple-system, 'Segoe UI', sans-serif;
   --radius: 12px;
   --max-width: 100%;
-  --adapted-width: 75%;
+  --adapted-width: 65%;
   --header-height: 128px;
 }
 
@@ -95,6 +95,6 @@ section { margin-bottom: 4rem; }
 
 @media (max-width: 768px) {
   :root {
-    --max-width: 95%;
+    --adapted-width: 95%;
   }
 }

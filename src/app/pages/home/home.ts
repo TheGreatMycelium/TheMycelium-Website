@@ -23,30 +23,17 @@ import { Seo } from "../../services/seo";
     <section>
       <div class="services">
         @for (service of services; track service.title) {
-          <article class="flex">
-            @if (!service.pair) {
-              <div class="service">
-                <h3>{{ service.title }}</h3>
-                <ul>
-                  @for (feature of service.features; track feature){
-                    <li>{{ feature }}</li>
-                  }
-                </ul>
-              </div>
-              <img src="{{ service.imageUrl }}" alt="Illustration Site Vitrine">
-            }
-            @else {
-              <img src="{{ service.imageUrl }}" alt="Illustration Site Vitrine">
-              <div class="service">
-                <h3>{{ service.title }}</h3>
-                <ul>
-                  @for (feature of service.features; track feature){
-                    <li>{{ feature }}</li>
-                  }
-                </ul>
-              </div> 
-            }
-          </article>
+          <div class="frame">
+            <div class="fakesite">
+              <img src="{{ service.imageUrl }}">
+              <h1>{{ service.title }}</h1>
+              <ul>
+                @for (feature of service.features; track feature) {
+                  <li><strong>{{ feature }}</strong></li>
+                }
+              </ul>
+            </div>
+          </div>
         }
       </div>
     </section>
