@@ -7,8 +7,6 @@ import { Seo } from '../../services/seo';
   selector: 'app-about',
   imports: [RouterLink],
   template:`
-    <h1>À propos</h1>
-
     <section class="intro">
       @for (paragraph of about.intro; track $index) {
         <p>{{ paragraph }}</p>

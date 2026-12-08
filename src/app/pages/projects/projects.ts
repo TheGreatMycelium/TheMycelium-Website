@@ -7,13 +7,15 @@ import { Seo } from '../../services/seo';
   selector: 'app-projects',
   imports: [ProjectCard],
   template: `
-   <h1>Les créations du Mycélium</h1>
-   <div class="projets">
-      @for (project of projects; track project.slug) {
-        <app-project-card [project]="project" />
-      }
-   </div>
-    `,
+  <section>
+    <h1>Les créations du Mycélium</h1>
+    <div class="projets">
+        @for (project of projects; track project.slug) {
+          <app-project-card [project]="project" />
+        }
+    </div>
+  </section>
+  `,
   styleUrl: './projects.scss',
 })
 export class Projects {

@@ -1,3 +1,8 @@
+section {
+  max-width: var(--adapted-width);
+  margin: 0 auto 4rem auto;
+}
+
 .projets {
     display: flex;
     flex-direction: row;

@@ -10,57 +10,59 @@ type Status = 'idle' | 'sending' | 'success' | 'error';
   selector: 'app-contact',
   imports: [ReactiveFormsModule],
   template: `
-    <p class="intro">Un projet, une question? Écris-moi, je réponds rapidement.</p>
+    <section>
+      <p class="intro">Un projet, une question? Écris-moi, je réponds rapidement.</p>
 
-    <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
-      <div class="field">
-        <label for="name">Nom</label>
-        <input id="name" type="text" formControlName="name" autocomplete="name" 
-          [attr.aria-invalid]="isInvalid('name')" />
-        @if (isInvalid('name')) {
-          <small class="error">Merci d'indiquer ton nom.</small>
-        }
-      </div>
-      
-      <div class="field">
-        <label for="email">E-mail</label>
-        <input id="email" type="email" formControlName="email" autocomplete="email"
-          [attr.aria-invalid]="isInvalid('email')" />
-        @if (isInvalid('email')) {
-          <small class="error">Merci d'indiquer une adresse email valide.</small>
-        }
-      </div>
+      <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+        <div class="field">
+          <label for="name">Nom</label>
+          <input id="name" type="text" formControlName="name" autocomplete="name" 
+            [attr.aria-invalid]="isInvalid('name')" />
+          @if (isInvalid('name')) {
+            <small class="error">Merci d'indiquer ton nom.</small>
+          }
+        </div>
+        
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" type="email" formControlName="email" autocomplete="email"
+            [attr.aria-invalid]="isInvalid('email')" />
+          @if (isInvalid('email')) {
+            <small class="error">Merci d'indiquer une adresse email valide.</small>
+          }
+        </div>
 
-      <div class="field">
-        <label for="message">Message</label>
-        <textarea id="message" rows="6" formControlName="Message"
-          [attr.aria-invalid]="isInvalid('Message')"></textarea>
-        @if (isInvalid('Message')) {
-          <small class="error">Ton message doit contenir au moins 10 caractères.</small>
-        }
-      </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" rows="6" formControlName="Message"
+            [attr.aria-invalid]="isInvalid('Message')"></textarea>
+          @if (isInvalid('Message')) {
+            <small class="error">Ton message doit contenir au moins 10 caractères.</small>
+          }
+        </div>
 
-      <!-- Honeypot -->
-      <div class="hp" aria-hidden="true">
-        <label for="website">Ne pas remplir</label>
-        <input id="website" type="text" formControlName="website" tabindex="-1" autocomplete="off" />
-      </div>
+        <!-- Honeypot -->
+        <div class="hp" aria-hidden="true">
+          <label for="website">Ne pas remplir</label>
+          <input id="website" type="text" formControlName="website" tabindex="-1" autocomplete="off" />
+        </div>
 
-      <button class="btn" type="submit" [disabled]="status() === 'sending'">
-        {{ status() === 'sending' ? 'Envoi en cours...' : 'Envoyer' }}
-      </button>
+        <button class="btn" type="submit" [disabled]="status() === 'sending'">
+          {{ status() === 'sending' ? 'Envoi en cours...' : 'Envoyer' }}
+        </button>
 
-      <div aria-live="polite">
-        @if (status() === 'success') {
-          <p class="feedback success">Merci, ton message a bien été envoyé !</p>
-        }
-        @if (status() === 'error') {
-          <p class="feedback failure">
-            Une erreur est survenu. Réessaie ou écris-moi directement par e-mail.
-          </p>
-        }
-      </div>
-    </form>
+        <div aria-live="polite">
+          @if (status() === 'success') {
+            <p class="feedback success">Merci, ton message a bien été envoyé !</p>
+          }
+          @if (status() === 'error') {
+            <p class="feedback failure">
+              Une erreur est survenu. Réessaie ou écris-moi directement par e-mail.
+            </p>
+          }
+        </div>
+      </form>
+    </section>
   `,
   styleUrl: './contact.scss',
 })
