@@ -15,6 +15,7 @@ import { NAV_LINKS } from '../../data/navigation';
             <strong>{{ site.name }}</strong>
           </div>
           <p>{{ site.tagline }}</p>
+          <p class="legal">© {{ year }} {{ site.name }}. Tous droits réservés.</p>
         </div>
 
         <nav aria-label="Navigation du pied de page">
@@ -31,8 +32,6 @@ import { NAV_LINKS } from '../../data/navigation';
           }
         </ul>
       </div>
-
-      <p class="legal">© {{ year }} {{ site.name }}. Tous droits réservés.</p>
     </footer>
   `,
   styleUrl: './footer.scss',

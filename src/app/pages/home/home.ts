@@ -21,9 +21,10 @@ import { Seo } from "../../services/seo";
     </section>
 
     <section>
-      <div class="services">
+      <div class="text-colored-section">
+        <h2>Besoins différents, <span>Site différent</span></h2>
         @for (service of services; track service.title) {
-          <div class="frame">
+          <div class="text-frame">
             <div class="fakesite">
               <img src="{{ service.imageUrl }}">
               <h1>{{ service.title }}</h1>
