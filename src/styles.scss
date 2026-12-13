@@ -49,7 +49,7 @@ main {
 
 //////// Capsules
 
-.text-colored-section {
+.text-colored-pod {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -58,7 +58,10 @@ main {
   background-image: linear-gradient(to bottom right, var(--color-text), var(--color-colored));
   gap: 8rem;
   padding: 3rem;
-  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);  
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+
+  &.text-card { background-image: linear-gradient(to top right, var(--color-text), var(--color-card));}
+  &.bg-muted { background-image: linear-gradient(to top right, var(--color-bg), var(--color-muted));}
 }
 
 .text-frame {
@@ -69,7 +72,24 @@ main {
   padding: 1%;
   display: flex;
   flex-wrap: wrap;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+.bg-card-h2 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: var(--color-bg);
+  filter: drop-shadow(0 0 1px var(--color-card))
+          drop-shadow(0 0 1px var(--color-card))
+          drop-shadow(0 0 1px var(--color-card))
+          drop-shadow(0 0 1px var(--color-card));
+  
+  span {
+    color: var(--color-card);
+    filter: drop-shadow(0 0 1px var(--color-bg))
+            drop-shadow(0 0 1px var(--color-bg))
+            drop-shadow(0 0 1px var(--color-bg))
+            drop-shadow(0 0 1px var(--color-bg));
+  }
 }
 
 body {
@@ -123,8 +143,9 @@ section { margin-bottom: 4rem; }
     --adapted-width: 95%;
   }
 
-  .text-colored-section {
-    padding: 3rem;
+  .text-colored-pod {
+    padding: .9rem;
+    gap: 5rem;
   }
 
   .text-frame {
