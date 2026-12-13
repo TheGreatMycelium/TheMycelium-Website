@@ -1,17 +1,26 @@
-{
-    "intro": [
-        "Je suis développeur Web et Webmaster spécialisé dans la création de sites sur mesure.",
-        "Mon objectif est d'optimiser l'architecture de mes sites, de sortes à garantir une bonne réactivité et une maintenance facile."
-    ],
-    "skillGroups": [
-        {
-            "category": "Web Dev", "skills": ["Angular", "Typescript", "HTML", "SCSS"]
-        },
-        {
-            "category": "Outils", "skills": ["Git", "NodeJs", "Netlify"]
-        },
-        {
-            "category": "Création via CMS", "skills": ["Wix", "SEO", "Accessibilité"]
-        }
-    ]
-}
+[   
+    {
+        "title": "D'où vient le Mycélium",
+        "content": "Originaire de Marseille, le Mycélium est actuellement localisé à Aix-en-Provence. Mais la nature même du projet veut qu'il se propage le plus loin possible."
+    },
+    {
+        "title": "Qui se cache derrière le Mycélium",
+        "content": "Thomas Pupunat, bientôt 29 ans. Je suis développeur de formation, mais je possède tout un tas d'autres cordes à mon arc, même si mon domaine de prédilection reste l'informatique."
+    },
+    {
+        "title": "Pourquoi Mycélium",
+        "content": "Mycélium, c'est le pseudo que j'arbore depuis longtemps à travers mes vagabondages sur les internets, et en particuliers sur les jeux-vidéos."
+    },
+    {
+        "title": "Les aspirations du Mycélium",
+        "content": "Le but est de rassembler, de service de plateforme pour permettre au plus grand nombre d'avoir accès à la visibilité de la manière la plus simple et efficace (et accessible !) possible."
+    },
+    {
+        "title": "Les partenariats du Mycélium",
+        "content": "Pour le moment je suis tout seul, le projet n'en est qu'à ses balbutiements, n'hésitez pas à me rejoindre !"
+    },
+    {
+        "title": "Est-ce que le Mycélium est rentable",
+        "content": "Pas du tout, et ça n'est pas son objectif premier, mais je serais très heureux que ça le devienne un jour !"
+    }
+]

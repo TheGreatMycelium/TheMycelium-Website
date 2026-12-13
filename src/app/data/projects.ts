@@ -5,7 +5,7 @@ export interface Project {
   title: string;
   description: string;
   tags: string[];
-  url?: string;
+  url: string;
   year?: number;
   details?: string[];
 }

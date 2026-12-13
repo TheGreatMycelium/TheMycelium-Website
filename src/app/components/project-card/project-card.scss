@@ -1,18 +1,40 @@
-.card {
-  background: var(--color-card);
-  border-radius: var(--radius);
-  padding: 1.5rem;
-  height: 100%;
-  border: 1px solid var(--color-colored);
+.project-card {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
 }
+
 h3 { margin: 0 0 .5rem; }
+
 p { color: var(--color-colored); }
+
 .tags {
   display: flex; flex-wrap: wrap; gap: .5rem;
   list-style: none; padding: 0; margin: 1rem 0;
+
+  li {
+    font-size: .8rem;
+    padding: .2rem .6rem;
+    border-radius: .2rem;
+    border: 1px solid var(--color-accent);
+    color: var(--color-accent);
+  }
+
+  &.details {
+    li {
+      border: 1px solid var(--color-card);
+      color: var(--color-card);
+    }
+  }
 }
-.tags li {
-  font-size: .8rem; padding: .2rem .6rem;
-  border-radius: 999px; border: 1px solid var(--color-accent);
-  color: var(--color-accent);
+
+/// Override
+
+.text-colored-pod {
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .project-card {
+    grid-template-columns: 1fr;
+  }
 }

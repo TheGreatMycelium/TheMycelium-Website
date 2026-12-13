@@ -119,8 +119,25 @@ section {
 
 .why-exemples {
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: 2fr 1fr;
   gap: 2rem;
+}
+
+.exemples {
+  .text-colored-pod {
+    gap: 3rem;
+  }
+
+  .projects {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 2rem;
+  }
+
+  a {
+    color: var(--color-bg);
+  }
 }
 
 .why {
@@ -128,13 +145,29 @@ section {
     gap: 2rem;
     padding: 2rem;
     p {
+      font-size: clamp(.8rem, 1.1vw, 1.5rem);
       border-radius: 1rem;
-      padding: .5rem;
+      padding: .8rem;
+      color: var(--color-bg);
     }
   }
 }
 
-.more { display: inline-block; margin-top: 1.5rem; }
+.presentation {
+  .text-colored-pod {
+    padding: 2rem;
+    gap: 3rem;
+  }
+}
+
+.presentation-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+}
 
 @media (max-width: 768px) {
   h3 { 
@@ -156,6 +189,14 @@ section {
 
   .why-exemples {
     grid-template-columns: 1fr;
+  }
+  
+  .why {
+    .text-colored-pod {
+      p {
+        font-size: clamp(1rem, 1vw, 1.5rem);        
+      }
+    }
   }
 
   li {

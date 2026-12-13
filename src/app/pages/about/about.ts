@@ -8,7 +8,7 @@ import { Seo } from '../../services/seo';
   imports: [RouterLink],
   template:`
     <section class="intro">
-      @for (paragraph of about.intro; track $index) {
+      @for (paragraph of about; track $index) {
         <p>{{ paragraph }}</p>
       }
     </section>
@@ -16,11 +16,11 @@ import { Seo } from '../../services/seo';
     <section>
       <h2>Compétences</h2>
       <div class="groups">
-        @for (group of about.skillGroups; track group.category) {
+        @for (group of about; track group.title) {
           <div class="group">
-            <h3>{{ group.category }}</h3>
+            <h3>{{ group.title }}</h3>
             <ul>
-              @for (skill of group.skills; track skill) {
+              @for (skill of group.content; track skill) {
                 <li>{{ skill }}</li>
               }
             </ul>

@@ -1,13 +1,8 @@
 import aboutJson from './about.json'
 
-export interface SkillGroup {
-    category: string;
-    skills: string[];
+export interface About {
+    title: string;
+    content: string;
 }
 
-export interface AboutContent {
-    intro: string[];
-    skillGroups: SkillGroup[];
-}
-
-export const ABOUT: AboutContent = aboutJson;
+export const ABOUT: About[] = aboutJson;
