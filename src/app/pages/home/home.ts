@@ -15,11 +15,6 @@ import { PrezCard } from "../../components/prez-card/prez-card";
       <img src="/the_mycelium_logo_round_web.svg" alt="" />
       <h1>Développement Web et Webmastering</h1>
       <p>Rejoins le Mycélium. Travailles l'esprit tranquille.</p>
-        <!--
-      <div class="actions">
-        <a routerLink="/realisations" class="btn btn-outline">Un projet? Parlons en ⇾</a>
-      </div>
-      -->
     </section>
 
     <section class="services">

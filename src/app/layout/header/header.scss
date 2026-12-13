@@ -16,7 +16,7 @@
   height: calc(var(--header-height) / 2);
   width: 60%;
   border-radius: 2rem;
-  padding: 0 2rem;
+  padding: 0 .5rem;
   background-color: var(--color-bg);
   opacity: .96;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
@@ -36,9 +36,19 @@
 nav {
   display: flex;
   gap: 1.5rem;
+  align-items: center;
 
   a { color: var(--color-muted); }
   a.active, a:hover { color: var(--color-text); }
+
+  a:nth-child(4) {
+    background-color: var(--color-text);
+    padding: .8rem;
+    border-radius: 2rem;
+  }
+
+  a:nth-child(4):hover { color: var(--color-bg); }
+  a:nth-child(4).active { color: var(--color-bg); }  
 }
 
 // Le bouton n'existe visuellement que sur mobile

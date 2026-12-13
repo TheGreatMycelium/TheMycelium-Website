@@ -30,12 +30,11 @@ import { SITE } from '../../data/site';
 
       <nav id="main-nav" aria-label="Navigation principale" [class.open]="open()">
         @for (link of links; track link.path) {
-          <a
-            [routerLink]="link.path" 
-            routerLinkActive="active"
-            [routerLinkActiveOptions]="{ exact: link.path === '/' }"
-            (click)="close()"
-          >{{ link.label }}</a>
+          <a [routerLink]="link.path" routerLinkActive="active"
+             [routerLinkActiveOptions]="{ exact: link.path === '/' }"
+             (click)="close()">
+            {{ link.label }}
+          </a>
         }
       </nav>
     </header>

@@ -38,6 +38,7 @@ section {
 }
 
 .text-frame {
+  transition-duration: 0.2s;
   .fakesite {
     width: 100%;
     border-radius: 1.9rem;
@@ -96,6 +97,10 @@ section {
   .fakesite > * {
     grid-area: 1 / 1;
   }
+}
+
+.text-frame:hover {
+  transform: scale(103%);
 }
 
 .why {

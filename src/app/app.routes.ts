@@ -8,8 +8,6 @@ export const routes: Routes = [
         title: 'Services', loadComponent: () => import('./pages/services/services').then(m => m.Services) },
     { path: 'realisations', 
         title: 'Réalisations', loadComponent: () => import('./pages/projects/projects').then(m => m.Projects) },
-    { path: 'a-propos', 
-        title: 'À propos', loadComponent: () => import('./pages/about/about').then(m => m.About) },
     { path: 'contact', 
         title: 'Contact', loadComponent: () => import('./pages/contact/contact').then(m => m.Contact) },
     { path: 'realisations/:slug', 

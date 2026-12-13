@@ -12,10 +12,6 @@
         "label": "Réalisations"
     },
     {
-        "path": "/a-propos",
-        "label": "À propos"
-    },
-    {
         "path": "/contact",
         "label": "Contact"
     }
