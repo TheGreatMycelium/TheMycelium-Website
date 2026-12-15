@@ -2,6 +2,7 @@ import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { CarrouselServices } from '../../components/carrousel-services/carrousel-services';
 import { Seo } from '../../services/seo';
+import { SERVICES } from '../../data/services';
 
 @Component({
   selector: 'app-services',
@@ -14,7 +15,7 @@ import { Seo } from '../../services/seo';
         <span>⇟⇣</span>
       </div>
 
-      <app-carrousel-services />      
+      <app-carrousel-services [services]="services"/> 
     </section>
 
     <section class="processes">
@@ -39,6 +40,7 @@ import { Seo } from '../../services/seo';
 })
 
 export class Services {
+  services = SERVICES;
 
   steps = [
     { title: 'Échange', text: 'On définit ensemble vos besoins, vos objectifs et votre budget.' },
