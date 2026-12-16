@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { CarrouselServices } from '../../components/carrousel-services/carrousel-services';
 import { Seo } from '../../services/seo';
@@ -15,7 +15,7 @@ import { SERVICES } from '../../data/services';
         <span>⇟⇣</span>
       </div>
 
-      <app-carrousel-services [services]="services"/> 
+      <app-carrousel-services id="services" [services]="services" [startAt]="startIndex()"/>
     </section>
 
     <section class="processes">
@@ -42,6 +42,8 @@ import { SERVICES } from '../../data/services';
 export class Services {
   services = SERVICES;
 
+  service = input<string>();
+  
   steps = [
     { title: 'Échange', text: 'On définit ensemble vos besoins, vos objectifs et votre budget.' },
     { title: 'Conception', text: 'Je propose une maquette et une structure adaptées à votre activité.' },
@@ -56,4 +58,11 @@ export class Services {
       path: '/services',
     })
   }
+
+  startIndex = computed(() => {
+    const id = this.service();
+    const i = id ? this.services.findIndex(s => s.title === id) : -1;
+    return i >= 0 ? i : null;
+  })
+
 }

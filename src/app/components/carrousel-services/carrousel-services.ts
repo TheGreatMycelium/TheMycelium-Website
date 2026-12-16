@@ -1,4 +1,4 @@
-import { afterNextRender, Component, DestroyRef, DOCUMENT, ElementRef, inject, input, signal, viewChild } from '@angular/core';
+import { afterNextRender, Component, DestroyRef, DOCUMENT, ElementRef, inject, Injector, input, signal, viewChild } from '@angular/core';
 import { Service } from '../../data/services';
 
 type Direction = 1 | -1;
@@ -57,6 +57,7 @@ export class CarrouselServices {
   index = signal(0);
   enhanced = signal(false);
   duration = `${TRANSITION_MS}ms`;
+  startAt = input<number | null>(null);
 
   private scene = viewChild.required<ElementRef<HTMLElement>>('scene');
   private pin = viewChild.required<ElementRef<HTMLElement>>('pin');
@@ -74,6 +75,8 @@ export class CarrouselServices {
   private touchStartX = 0;
   private touchStartY = 0;
   private touchHandled = true;
+
+  private injector = inject(Injector);
 
   constructor() {
     afterNextRender(() => this.setup());
@@ -105,7 +108,12 @@ export class CarrouselServices {
       window.removeEventListener('keydown', this.onKeyDown);
       this.unlock();
       root.style.removeProperty('scrollbar-gutter');
-    })
+    });
+
+    const target = this.startAt();
+    if (target !== null && target >= 0 && target < this.services().length) {
+      afterNextRender(() => this.openAt(target), { injector: this.injector });
+    }
   }
 
   private measure() {
@@ -156,7 +164,7 @@ export class CarrouselServices {
     this.locked = false;
     const root = this.doc.documentElement.style;
     root.removeProperty('overflow');
-    root.removeProperty('touche-action');
+    root.removeProperty('touch-action');
     root.removeProperty('overscroll-behavior');
   }
 
@@ -177,6 +185,13 @@ export class CarrouselServices {
 
     const target = direction > 0 ? start + zone + pinHeight : Math.max(0, start - pinHeight);
     window.scrollTo({ top: target, behavior: 'smooth'});
+  }
+
+  private openAt(index: number) {
+    const { start } = this.measure();
+    window.scrollTo({ top: start, behavior: 'instant'});
+    this.lastY = window.scrollY;
+    this.lock(index);
   }
 
   private onWheel = (e: WheelEvent) => {

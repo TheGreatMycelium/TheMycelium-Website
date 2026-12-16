@@ -1,4 +1,4 @@
-import { afterNextRender, Component, DestroyRef, ElementRef, inject, viewChild } from "@angular/core";
+import { Component, inject} from "@angular/core";
 import { RouterLink } from "@angular/router";
 import { ProjectCard } from "../../components/project-card/project-card";
 import { SERVICES } from "../../data/services";
@@ -22,7 +22,7 @@ import { PrezCard } from "../../components/prez-card/prez-card";
         <h2 class="bg-card-h2">Besoins différents, <span>Site différent</span></h2>
         @for (service of services; track service.title) {
           <div class="text-frame">
-            <div class="fakesite">
+            <a [routerLink]="['/services']" [queryParams]="{ service: service.title }" fragment="services" class="fakesite">
               <img src="{{ service.imageUrl }}">
               <h1>{{ service.title }}</h1>
               <ul>
@@ -30,7 +30,7 @@ import { PrezCard } from "../../components/prez-card/prez-card";
                   <li><strong>{{ feature }}</strong></li>
                 }
               </ul>
-            </div>
+            </a>
           </div>
         }
       </div>

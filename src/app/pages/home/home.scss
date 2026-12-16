@@ -103,12 +103,6 @@ section {
   transform: scale(103%);
 }
 
-.why {
-  p {
-    margin: 0;
-  }
-}
-
 .text-colored-pod {
   .bg-card-h2 {
     width: 80%;
@@ -150,10 +144,10 @@ section {
     gap: 2rem;
     padding: 2rem;
     p {
-      font-size: clamp(.8rem, 1.1vw, 1.5rem);
+      font-size: clamp(.8rem, 1vw, 1rem);
       border-radius: 1rem;
       padding: .8rem;
-      color: var(--color-bg);
+      color: var(--color-accent);
     }
   }
 }
