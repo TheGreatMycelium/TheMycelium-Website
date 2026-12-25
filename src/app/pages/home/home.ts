@@ -6,10 +6,11 @@ import { PROJECTS } from "../../data/projects";
 import { Seo } from "../../services/seo";
 import { ABOUT } from "../../data/about";
 import { PrezCard } from "../../components/prez-card/prez-card";
+import { Reveal } from "../../directive/reveal";
 
 @Component({
   selector: 'app-home',
-  imports: [RouterLink, ProjectCard, PrezCard],
+  imports: [RouterLink, ProjectCard, PrezCard, Reveal],
   template: `
     <section class="hero" #hero>
       <img src="/the_mycelium_logo_round_web.svg" alt="" />
@@ -19,15 +20,18 @@ import { PrezCard } from "../../components/prez-card/prez-card";
 
     <section class="services">
       <div class="text-colored-pod">
-        <h2 class="bg-card-h2">Besoins différents, <span>Site différent</span></h2>
-        @for (service of services; track service.title) {
-          <div class="text-frame">
+        <h2 class="bg-card-h2">
+          Besoin différent 
+          <span>Site différent</span>
+        </h2>
+        @for (service of services; track service.title; let i = $index) {
+          <div appReveal="right" [revealDelay]="i * 150" class="text-frame">
             <a [routerLink]="['/services']" [queryParams]="{ service: service.title }" fragment="services" class="fakesite">
               <img src="{{ service.imageUrl }}">
               <h1>{{ service.title }}</h1>
               <ul>
                 @for (feature of service.features; track feature) {
-                  <li><strong>{{ feature }}</strong></li>
+                  <li>{{ feature }}</li>
                 }
               </ul>
             </a>
@@ -37,17 +41,6 @@ import { PrezCard } from "../../components/prez-card/prez-card";
     </section>
 
     <section class="why-exemples">
-      <div class="exemples">
-        <div class="text-colored-pod">
-          <h2 class="bg-card-h2">Les dernières créations du <span>Mycélium</span></h2>
-          <div class="projects">
-            @for (project of latestProjects; track project.slug) {
-              <app-project-card [project]="project" />
-            }
-          </div>
-          <a routerLink="realisations" class="more">Toutes les réalisations →</a>
-        </div>
-      </div>
       <div class="why">
         <div class="text-colored-pod text-card">
           <h2 class="bg-card-h2">Un site Web en 2027, <span>encore pertinent?</span></h2>
@@ -63,6 +56,18 @@ import { PrezCard } from "../../components/prez-card/prez-card";
           <p class="text-colored-pod surface-muted">
             Un site, c'est aussi une valeur sûre dans le monde de l'IA. Les gens ne cherchent plus sur google, il demande à ChatGPT, et les réponses qu'il donnera seront directement liées à votre présence en ligne, aux commentaires des gens, aux mentions qui sont faites de vous et à la solidité de votre image sur le web.
           </p>
+        </div>
+      </div>
+
+      <div class="exemples">
+        <div class="text-colored-pod">
+          <h2 class="bg-card-h2">Les dernières créations du <span>Mycélium</span></h2>
+          <div class="projects">
+            @for (project of latestProjects; track project.slug) {
+              <app-project-card [project]="project" />
+            }
+          </div>
+          <a routerLink="realisations" class="more">Toutes les réalisations →</a>
         </div>
       </div>
     </section>

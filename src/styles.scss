@@ -1,3 +1,18 @@
+@font-face {
+  font-family: 'Fraunces';
+  src: url('/fonts/title/fraunces/Fraunces-ExtraLightItalic.ttf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Lora';
+  src: url('/fonts/paragraph/lora/Lora-BoldItalic.ttf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Caveat';
+  src: url('/fonts/emphasis/caveat/Caveat-Regular.ttf') format('opentype');
+}
+
 :root {
   --color-bg: #EFD2B6;
   --color-surface: #7C4C26;
@@ -9,7 +24,9 @@
 
   --color-accent: #1C0F0F;
 
-  --font-main: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-main: 'Lora', serif;
+  --font-title : 'Fraunces', Georgia, serif;
+  --font-emphasis: 'Caveat', Georgia, serif;
   --radius: 3rem;
   --max-width: 98%;
   --adapted-width: 75%;
@@ -47,6 +64,23 @@ main {
 
 * { box-sizing: border-box; }
 
+.reveal {
+  opacity: 0;
+  transition:
+    opacity .7s ease-out var(--reveal-delay, 0ms),
+    transform .7s cubic-bezier(.2, .7, .2, 1) var(--reveal-delay, 0ms);
+}
+
+.reveal[data-reveal='up']    { transform: translateY(28px); }
+.reveal[data-reveal='left']  { transform: translateX(-40px); }
+.reveal[data-reveal='right'] { transform: translateX(40px); }
+.reveal[data-reveal='zoom']  { transform: scale(.92); }
+
+.reveal.revealed {
+  opacity: 1;
+  transform: none;
+}
+
 //////// Capsules
 
 .text-colored-pod {
@@ -77,6 +111,7 @@ main {
 }
 
 .bg-card-h2 {
+  font-family: var(--font-title);
   font-size: clamp(2rem, 5vw, 3.5rem);
   color: var(--color-bg);
   filter: drop-shadow(0 0 1px var(--color-card))
