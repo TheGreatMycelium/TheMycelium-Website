@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'Fraunces';
-  src: url('/fonts/title/fraunces/Fraunces-ExtraLightItalic.ttf') format('opentype');
+  src: url('/fonts/title/fraunces/Fraunces-LightItalic.ttf') format('opentype');
 }
 
 @font-face {
@@ -28,7 +28,7 @@
   --font-title : 'Fraunces', Georgia, serif;
   --font-emphasis: 'Caveat', Georgia, serif;
   --radius: 3rem;
-  --max-width: 98%;
+  --max-width: 96%;
   --adapted-width: 75%;
   --header-height: 128px;
 }
@@ -62,6 +62,11 @@ main {
   flex: 1;
 }
 
+h1, h2, h3 {
+  font-family: var(--font-title);
+  margin: 0;
+}
+
 * { box-sizing: border-box; }
 
 .reveal {
@@ -82,37 +87,54 @@ main {
 }
 
 //////// Capsules
-
-.text-colored-pod {
+ 
+.flex-pod {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
+  flex-direction: row;
+
+  &.column {flex-direction: column;}
+}
+
+.styling-pod-casual {
   border-radius: var(--radius);
-  background-image: linear-gradient(to bottom right, var(--color-text), var(--color-colored));
   gap: 8rem;
   padding: 3rem;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+  background-image: linear-gradient(to top right, var(--color-text), var(--color-colored));
 
-  &.text-card { background-image: linear-gradient(to top right, var(--color-text), var(--color-card));}
-  &.surface-muted { background-image: linear-gradient(to top right, var(--color-surface), var(--color-muted));}
-  &.bg-muted { background-image: linear-gradient(to top right, var(--color-bg), var(--color-muted));}
+  &.inverted { background-image: linear-gradient(to bottom left, var(--color-text), var(--color-colored));}
+
+  &.warmer { background-image: linear-gradient(to top right, var(--color-text), var(--color-card));}
+  &.warmer-inverted { background-image: linear-gradient(to bottom left, var(--color-text), var(--color-card));}
+  &.alternative { background-image: linear-gradient(to top right, var(--color-surface), var(--color-muted));}
+  &.alternative-inverted { background-image: linear-gradient(to bottom left, var(--color-surface), var(--color-muted));}
+  &.brighter { background-image: linear-gradient(to top right, var(--color-bg), var(--color-muted));}
+  &.brighter-inverted { background-image: linear-gradient(to bottom left, var(--color-bg), var(--color-muted));}
 }
 
-.text-frame {
-  width: 45%;
+.text-enlight {
+  color: var(--color-colored);
+}
+
+.frame {
   background-color: var(--color-text);
   border: 1px solid var(--color-bg);
   border-radius: 2rem;
-  padding: 1%;
-  display: flex;
-  flex-wrap: wrap;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
 }
 
-.bg-card-h2 {
+.h1-custom {
+  text-shadow: 0 -2px 1px var(--color-bg),
+                -2px 0 1px var(--color-bg),
+                0 2px 1px var(--color-bg),
+                2px 0 1px var(--color-bg);
+  font-size: clamp(2rem, 5vw, 4.5rem);
+}
+
+.h2-custom {
   font-family: var(--font-title);
-  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-size: clamp(2rem, 5vw, 3rem);
   color: var(--color-bg);
   filter: drop-shadow(0 0 1px var(--color-card))
           drop-shadow(0 0 1px var(--color-card))
@@ -128,6 +150,15 @@ main {
   }
 }
 
+.h3-custom {
+  color: var(--color-muted);
+  filter: 
+    drop-shadow(1px 0 1px var(--color-colored))
+    drop-shadow(0 1px 1px var(--color-colored))
+    drop-shadow(-1px 0 1px var(--color-colored))
+    drop-shadow(0 -1px 1px var(--color-colored));  
+}
+
 body {
   margin: 0;
   background: var(--color-bg);
@@ -141,12 +172,6 @@ a { color: var(--color-text); text-decoration: none; }
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1.5rem;
-}
-
-.flex {
-  display: flex;
-  align-items: center;
   gap: 1.5rem;
 }
 

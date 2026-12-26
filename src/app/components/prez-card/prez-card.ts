@@ -4,7 +4,7 @@ import { About } from '../../data/about';
 @Component({
   selector: 'app-prez-card',
   template: `
-    <article class="card text-colored-pod">
+    <article class="card">
       <div class="proposition">
         <h3>{{ presentation().title }}</h3>
         <p>{{ presentation().content }}</p>
