@@ -55,7 +55,7 @@ nav {
 .menu-toggle { display: none; }
 
 @media (max-width: 768px) {
-  .header { padding: 0 1rem; justify-content: space-between;}
+  .header { padding: 0 1rem; justify-content: space-between; width: 90%;}
 
   .menu-toggle {
     display: flex;
@@ -111,10 +111,4 @@ nav {
 
 @media (prefers-reduced-motion: reduce) {
   .menu-toggle span { transition: none; }
-}
-
-@media (max-width: 768px) {
-  .header {
-    width: 90%;
-  }
 }

@@ -4,6 +4,11 @@
 }
 
 @font-face {
+  font-family: 'Fraunces-Alternative';
+  src: url('/fonts/title/fraunces/Fraunces-Medium.ttf') format('opentype');
+}
+
+@font-face {
   font-family: 'Lora';
   src: url('/fonts/paragraph/lora/Lora-BoldItalic.ttf') format('opentype');
 }
@@ -26,6 +31,7 @@
 
   --font-main: 'Lora', serif;
   --font-title : 'Fraunces', Georgia, serif;
+  --font-title-alternative : 'Fraunces-Alternative', Georgia, serif;
   --font-emphasis: 'Caveat', Georgia, serif;
   --radius: 3rem;
   --max-width: 96%;
@@ -50,7 +56,6 @@ app-root {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  overflow: hidden;
 }
 
 main {
@@ -91,6 +96,7 @@ h1, h2, h3 {
   flex-direction: row;
   gap: 8rem;
   padding: 3rem;
+  overflow: hidden;
 
   &.column {flex-direction: column;}
 }

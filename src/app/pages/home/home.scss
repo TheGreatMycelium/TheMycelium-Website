@@ -7,6 +7,7 @@
   justify-content: center;
   align-items: center;
   text-align: center;
+  overflow: hidden;
 
   img {
     position: absolute;
@@ -21,7 +22,7 @@
 
   p {
     color: var(--color-colored);
-    font-size: clamp(1rem, 4vw, 2rem);
+    font-size: clamp(1.5rem, 4vw, 2rem);
     font-family: var(--font-emphasis);
     text-shadow: 0 -2px 1px var(--color-bg),
                  -2px 0 1px var(--color-bg),
@@ -128,7 +129,7 @@
   }
   
   p {
-    font-size: clamp(.8rem, 1vw, 1rem);
+    font-size: clamp(1rem, 2vw, 1rem);
     border-radius: 1rem;
     padding: .8rem;
     color: var(--color-accent);
@@ -138,6 +139,7 @@
 .creations {
   gap: 2rem;
   align-items: center;
+  height: fit-content;
 
   .h2-custom {
     width: 90%;
@@ -191,10 +193,10 @@
   .hero {    
     img {
       height: 80%;
-      top: 10%;
+      top: 0;
     }
     
-    .scroll-bait { display: block; position: absolute; bottom: 5%;}
+    .scroll-bait { display: block; position: absolute; bottom: 12%;}
   }
 
   .services {
