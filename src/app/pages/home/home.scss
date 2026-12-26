@@ -12,8 +12,8 @@
   img {
     position: absolute;
     z-index: -1;
-    top: -18%;
-    height: 130%;
+    top: -5%;
+    height: 100%;
   }
 
   .scroll-bait {
@@ -43,7 +43,7 @@
 }
 
 .frame {
-  max-width: 43%;
+  max-width: 45%;
   height: fit-content;
   display: flex;
   flex-wrap: wrap;
@@ -67,9 +67,10 @@
       height: fit-content;
       position: relative;
       justify-self: center;
-      top: -65%;
-      right: -10%;
+      top: -58%;
+      right: -8%;
       font-size: clamp(2rem, 4vw, 4rem);
+      font-family: var(--font-title-alternative);
     }
 
     ul {
@@ -122,17 +123,22 @@
 .why {
   gap: .5rem;
   height: fit-content;
+  align-items: center;
   
   .flex-pod {
     gap: 1rem;
     padding: 2rem;
+  }
+
+  .h2-custom {
+    width: 90%;
   }
   
   p {
     font-size: clamp(1rem, 2vw, 1rem);
     border-radius: 1rem;
     padding: .8rem;
-    color: var(--color-accent);
+    color: var(--color-text);
   }
 }
 

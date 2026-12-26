@@ -42,7 +42,7 @@ import { Reveal } from "../../directive/reveal";
     </section>
 
     <section class="why-creations">
-      <div class="why flex-pod column styling-pod warmer">
+      <div class="why flex-pod column styling-pod">
         <h2 class="h2-custom">Un site Web<br><span>en 2027?</span></h2>
         <p class="styling-pod alternative" appReveal="left" [revealDelay]="0">
           Un site Web, c'est une visibilité instantanée.<br><br>
@@ -50,15 +50,15 @@ import { Reveal } from "../../directive/reveal";
           Vous êtes seul maitre à bord, laissez votre créativité s'exprimer et résonner chez les autres.
         </p>
         <p class="styling-pod alternative" appReveal="left" [revealDelay]="150">
-          Un site web, c'est un argument de stabilité.<br><br>
+          Un site Web, c'est un argument de stabilité.<br><br>
           Toute grande enseigne, toute entreprise sérieuse possède un site web, c'est un outil rassurant pour le client ou le patient, encore plus aujourd'hui où la création de site web est devenue beaucoup plus simple et accessible qu'avant.
         </p>
         <p class="styling-pod alternative" appReveal="left" [revealDelay]="300">
-          Un site web, c'est un endroit de liberté.<br><br>
+          Un site Web, c'est un lieu de liberté.<br><br>
           C'est là où vous pouvez vous permettre d'aller plus loin, de proposer des explications plus poussées, des tests, des réflexions, des jeux interactifs, des expériences pour mettre en avant votre activité, vos talents et vos créations.
         </p>
         <p class="styling-pod alternative" appReveal="left" [revealDelay]="400">
-          Un site, c'est aussi une ressource de l'IA.<br><br>
+          Un site Web, c'est aussi une ressource de l'IA.<br><br>
           Aujourd'hui, les gens ne cherchent plus sur google, ils demandent à ChatGPT, et ses réponses sont directement liées à votre présence en ligne, aux commentaires des gens, aux mentions qui sont faites de vous et à la solidité de votre image sur le web.
         </p>
       </div>

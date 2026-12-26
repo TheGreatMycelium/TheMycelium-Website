@@ -159,10 +159,9 @@ h1, h2, h3 {
   font-size: clamp(1rem, 5vw, 2rem);
   color: var(--color-muted);
   filter: 
-    drop-shadow(1px 0 1px var(--color-colored))
-    drop-shadow(0 1px 1px var(--color-colored))
-    drop-shadow(-1px 0 1px var(--color-colored))
-    drop-shadow(0 -1px 1px var(--color-colored));  
+    drop-shadow(1px 0 1px black)
+    drop-shadow(0 1px 1px black)
+    drop-shadow(-1px 0 1px black);  
 }
 
 body {
