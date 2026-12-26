@@ -1,21 +1,22 @@
 .hero {
   height: calc(100svh - var(--header-height));
 
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
 
-  .scroll-bait {
-    display: none;
-  }
-
   img {
     position: absolute;
     z-index: -1;
-    top: -10%;
-    height: 125%;
+    top: -18%;
+    height: 130%;
+  }
+
+  .scroll-bait {
+    display: none;
   }
 
   p {
@@ -187,9 +188,7 @@
     margin: 0 0 1.5rem;
   }
 
-  .hero { 
-    --boost-extra: 0.2;
-    
+  .hero {    
     img {
       height: 80%;
       top: 10%;
