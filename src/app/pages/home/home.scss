@@ -75,7 +75,7 @@
       list-style: none;
       color: var(--color-text);
       grid-template-columns: repeat(2, 50%);
-      height: 75%;
+      gap: .5rem;
       display: flex;
       flex-direction: column;
       justify-content: space-around;
@@ -107,29 +107,39 @@
   }
 }
 
-.why-exemples {
+.why-creations {
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 2rem;
-}
 
-.why {
   .flex-pod {
-    gap: 1rem;
-    padding: 2rem;
-
-    p {
-      font-size: clamp(.8rem, 1vw, 1rem);
-      border-radius: 1rem;
-      padding: .8rem;
-      color: var(--color-accent);
-    }
+    padding: 1.5rem;
   }
 }
 
-.exemples {
-  .styling-pod-casual {
-    gap: 3rem;
+.why {
+  gap: .5rem;
+  height: fit-content;
+  
+  .flex-pod {
+    gap: 1rem;
+    padding: 2rem;
+  }
+  
+  p {
+    font-size: clamp(.8rem, 1vw, 1rem);
+    border-radius: 1rem;
+    padding: .8rem;
+    color: var(--color-accent);
+  }
+}
+
+.creations {
+  gap: 2rem;
+  align-items: center;
+
+  .h2-custom {
+    width: 90%;
   }
 
   .projects {
@@ -140,15 +150,17 @@
   }
 
   a {
+    font-family: var(--font-emphasis);
     color: var(--color-bg);
+    font-size: clamp(.8rem, 4vw, 1.5rem);
   }
 }
 
 .presentation {
   width: var(--adapted-width);
   margin: 0 auto;
-  .styling-pod-casual {
-    width: 100%;
+
+  .styling-pod {
     padding: 2rem;
     gap: 3rem;
   }
@@ -162,6 +174,13 @@
   width: 100%;
 }
 
+
+////////
+/// mobile version /// 
+////////
+
+
+
 @media (max-width: 768px) {
   h3 { 
     text-align: center;
@@ -170,30 +189,58 @@
 
   .hero { 
     --boost-extra: 0.2;
-    img { width: 100%;}
+    
+    img {
+      height: 80%;
+      top: 10%;
+    }
+    
     .scroll-bait { display: block; position: absolute; bottom: 5%;}
   }
 
-  .styling-pod-casual {
+  .services {
+    .frame {
+      max-width: var(--max-width);
+      padding: .5rem;
+      border-radius: 1.5rem;
+
+      ul {
+        margin: 0;
+        gap: 0;
+      }
+    }
+
+    .h3-custom {
+      margin: 0;
+    }
+  }
+
+  .flex-pod {
     .h2-custom {
       width: 90%;
       right: 0;
     }
   }
 
-  .why-exemples {
+  .why-creations {
     grid-template-columns: 1fr;
   }
   
   .why {
-    .styling-pod-casual {
+    .flex-pod {
       p {
         font-size: clamp(1rem, 1vw, 1.5rem);        
       }
     }
   }
 
-  li {
-    font-size: clamp(0.3rem, 1vw, 0.5rem);
+  .presentation {
+    .styling-pod {
+      gap: 2rem;
+    }
+  }
+
+  .presentation-grid {
+    gap: 2rem;
   }
 }

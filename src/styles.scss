@@ -92,14 +92,14 @@ h1, h2, h3 {
   display: flex;
   flex-wrap: wrap;
   flex-direction: row;
+  gap: 8rem;
+  padding: 3rem;
 
   &.column {flex-direction: column;}
 }
 
-.styling-pod-casual {
+.styling-pod {
   border-radius: var(--radius);
-  gap: 8rem;
-  padding: 3rem;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
   background-image: linear-gradient(to top right, var(--color-text), var(--color-colored));
 
@@ -125,16 +125,17 @@ h1, h2, h3 {
 }
 
 .h1-custom {
+  font-family: var(--font-title);
+  font-size: clamp(2rem, 13vw, 4.5rem);
   text-shadow: 0 -2px 1px var(--color-bg),
                 -2px 0 1px var(--color-bg),
                 0 2px 1px var(--color-bg),
                 2px 0 1px var(--color-bg);
-  font-size: clamp(2rem, 5vw, 4.5rem);
 }
 
 .h2-custom {
   font-family: var(--font-title);
-  font-size: clamp(2rem, 5vw, 3rem);
+  font-size: clamp(1.5rem, 8vw, 3rem);
   color: var(--color-bg);
   filter: drop-shadow(0 0 1px var(--color-card))
           drop-shadow(0 0 1px var(--color-card))
@@ -151,6 +152,8 @@ h1, h2, h3 {
 }
 
 .h3-custom {
+  font-family: var(--font-title);
+  font-size: clamp(1rem, 5vw, 2rem);
   color: var(--color-muted);
   filter: 
     drop-shadow(1px 0 1px var(--color-colored))
@@ -205,12 +208,12 @@ section { margin-bottom: 4rem; }
     --adapted-width: 95%;
   }
 
-  .text-colored-pod {
+  .styling-pod {
     padding: .9rem;
     gap: 5rem;
   }
 
-  .text-frame {
+  .frame {
     width: 90%;
   }
 }
